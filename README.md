@@ -34,4 +34,4 @@ This project focuses on **image-based garment warping**, not 3D models.
 
 ---
 
-## 📂 Project Structure
+
